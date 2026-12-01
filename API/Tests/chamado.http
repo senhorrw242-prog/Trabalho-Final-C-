@@ -1,0 +1,16 @@
+### Listar todos os chamados
+GET http://localhost:5000/api/chamado/listar
+
+### Cadastrar um novo chamado
+POST http://localhost:5000/api/chamado/cadastrar
+Content-Type: application/json
+
+{
+    "descricao": "Trocar memórias"
+}
+
+### Alterar chamado
+PATCH http://localhost:5000/api/chamado/alterar/3
+
+### Listar Não Resolvidos
+GET http://localhost:5000/api/chamado/naoresolvidos
